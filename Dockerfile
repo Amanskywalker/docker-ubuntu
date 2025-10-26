@@ -1,4 +1,4 @@
-FROM ubuntu:18.04
+FROM ubuntu:24.04
 MAINTAINER amanskywalker (mail@amanskywalker.xyz)
 
 RUN apt-get update -qy
